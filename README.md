@@ -9,7 +9,7 @@ ShopEZ is a mobile e-commerce application built with React Native and Expo. It a
 Follow these steps to get your development environment set up.
 
 ### 1. Clone the Repository
-
+The project is using the "master" branch
 First, clone the project to your local machine.
 
 ```bash
