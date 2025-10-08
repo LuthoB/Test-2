@@ -1,11 +1,19 @@
-Section A: Things you should know
+# ShopEZ Mobile App
+
+ShopEZ is a mobile e-commerce application built with React Native and Expo. It allows users to browse products, manage a shopping cart, and authenticate using Firebase.
+
+---
+
+## Setup and Installation
+
+Follow these steps to get your development environment set up.
 
 ### 1. Clone the Repository
 
-First, clone the project to laptop
+First, clone the project to your local machine.
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/LuthoB/DSW-Test-2.git
 cd ShopEZ
 ```
 
